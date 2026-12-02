@@ -26,6 +26,7 @@ This is the website for CS 340, Fall 2026 at York College.  All information abou
 * **Sep 18** &mdash; The practice exam and solutions for Exam 1 have been posted.
 * **Sep 24** &mdash; Exam 1 will be held in class. The practice exam and solutions have been posted.
 * **Nov 5** &mdash; Exam 2 will be held in class. The practice exam and solutions have been posted.
+* **Dec 10** &mdash; Exam 3 (Final) will be held in class. The practice exam and solutions have been posted.
 
 
 <!--
