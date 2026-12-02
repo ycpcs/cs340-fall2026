@@ -15,3 +15,6 @@ This page links to practice exams and practice problems.
 
 > [Solution](cs340-fall2016-exam02-solution.zip)
 
+[Exam 3 practice (handout)](CS340_exam3_practice.pdf), [Exam 3 practice (zipfile)](exam3_practice.zip)
+> [Solution](exam3_practice_sol.zip)
+
