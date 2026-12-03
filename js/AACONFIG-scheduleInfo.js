@@ -118,7 +118,7 @@ courseInfo.classPeriods = [
 		lab: new Lab("No lab", "")
 	},
 	{
-		topic: new Topic("** Final Exam: 8 - 9:15 AM (same as our class time)", "")
+		topic: new Topic("** Final Exam: 9 - 10:15 AM (NOT our class time)", "")
 	},
 ];
 
